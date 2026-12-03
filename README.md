@@ -8,9 +8,6 @@
 
 ## Activity
 
-<p align="center">
-  <img  alt="midhunr-dev contribution activity" />
-</p>
 
 ## About
 
