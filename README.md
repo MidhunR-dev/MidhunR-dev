@@ -9,7 +9,7 @@
 ## Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=midhunr-dev&theme=zen" alt="midhunr-dev contribution activity" />
+  <img  alt="midhunr-dev contribution activity" />
 </p>
 
 ## About
