@@ -6,7 +6,6 @@
 
 **Midhun R** · Product-minded developer
 
-## Activity
 
 
 ## About
